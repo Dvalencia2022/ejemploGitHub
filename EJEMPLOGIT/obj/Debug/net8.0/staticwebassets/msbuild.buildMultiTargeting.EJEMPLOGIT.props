@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\EJEMPLOGIT.props" />
-</Project>
